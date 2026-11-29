@@ -2,7 +2,7 @@
 
  **Special thanks to D.Smith for helping and inspiring me for writing this :)!**
 
- This guide assumes you've chosen the **pre-programmed** option when you've bought the Open AIR Mini. This guide will guide you trough the installation/Home Assistant proces.
+ This guide assumes you've chosen the **pre-programmed** option when you've bought the Open AIR Mini. This guide will guide you through the installation/Home Assistant process.
 
  ## Introduction
 
@@ -20,7 +20,7 @@ Please be aware that this project operates independently and does not have suppo
 
  ## Installation in a Orcon MVS-15xx
 
- The installation proces is done in 7 easy steps!
+ The installation process is done in 7 easy steps!
 
  1. Locating Your Orcon MVS-15xx
  2. Remove Power
@@ -33,9 +33,9 @@ Please be aware that this project operates independently and does not have suppo
 # 1 Locating Your MVS-15xx Silent
 
 The location of your ventilation box can vary within your home. We encourage you to locate it. As a homeowner, this task should be straightforward and can be quite an enlightening step in familiarizing yourself further with your home's infrastructure. ;)
-Please remove the white cover. You will be greated with:
+Please remove the white cover. You will be greeted with:
 <p align="center">
-  <img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Mini/Pictures/1_Orcon.jpg"/>
+  <img src="Pictures/1_Orcon.jpg"/>
 </p>
 
 The cover may prove challenging to detach as it is secured by four semi-circular white components (on the sides of the box). I managed to wedge a screwdriver beneath these parts. This action revealed the inner workings of Orcon ventilation box.
@@ -51,7 +51,7 @@ If you're unsure about any aspect of these steps or find them confusing, don't h
 Proceed to detach the cables from the original Orcon hardware:
 For the two big connectors you need to pinch the white tab. For the smaller four pin connector, just pull.
 <p align="center">
-  <img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Mini/Pictures/2_Orcon.jpg"/>
+  <img src="Pictures/2_Orcon.jpg"/>
 </p>
 
 
@@ -59,7 +59,7 @@ For the two big connectors you need to pinch the white tab. For the smaller four
 
 Push the two tabs on the side, and pull the board up. It should lift right up.
 <p align="center">
-  <img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Mini/Pictures/3_Orcon.jpg"/>
+  <img src="Pictures/3_Orcon.jpg"/>
 </p>
 
 
@@ -69,19 +69,19 @@ Be sure to safely store the original circuit board after removal. If you ever de
 
 For the installation of the Open AIR Mini, position it as follows:
 <p align="center">
-  <img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Mini/Pictures/4_Orcon.jpg"/>
+  <img src="Pictures/4_Orcon.jpg"/>
 </p>
 
 Gently pull the tabs to the side again and slide the Open AIR Mini in place.
 
 # 5. Connect your Open AIR Mini
 
-To provide power to your Open Air Mini, you'll need to connect the power cable to the white connector labled "Power Input". 
-To provide power to your Orcon Motor, you'll need to connect the power cable to the white connector labled "Motor Output". 
+To provide power to your Open Air Mini, you'll need to connect the power cable to the white connector labeled "Power Input". 
+To provide power to your Orcon Motor, you'll need to connect the power cable to the white connector labeled "Motor Output". 
 
 Please pay close attention to the sequence in which the cables need to be connected:
 <p align="center">
-  <img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Mini/Pictures/5_Orcon.jpg"/>
+  <img src="Pictures/5_Orcon.jpg"/>
 </p>
 
 Once all the cables are connected, make it a point to give each of them a gentle pull. This is to doubly ensure that they are firmly and correctly connected, providing a secure foundation for optimal operation.
@@ -96,30 +96,32 @@ Now you can finally close the ventilation box.
 
 # 7. Adding the Open AIR Mini to Home Assistant
 
-Now open your home assistant page.
-If this is the first time using a ESPHOME device:
-Go to settings -> Integrations -> Set up a new integration -> Search for esphome.
-Now click the esphome intergration and fill in the IP adress of the Home Assistant server. 
+Adding the Open AIR Mini to Home Assistant is done in two steps: first you connect the Open AIR Mini to **your Wi-Fi network**, then you add it to **Home Assistant**.
 
-Use your mobile phone and or laptop for this step. Please connect to the following network: "Open-AIR-Mini Fallback"
-Use this password: "ChangeMe@123!"
-Once you've successfully connected to the fallback hotspot using your phone or laptop, opening your browser should direct you to a landing page where you can establish your own network.
-If you don't automatically land on this page, you can manually navigate to it by entering the following URL: http://192.168.4.1 in the browser and navigate to it.
-Upon reaching this page, you should be greeted with a screen that resembles the following:
+> ⚠ The Open AIR Mini only works with **2.4 GHz** Wi-Fi. Using a **hidden** Wi-Fi network (hidden SSID)? Then you can't use the pre-programmed firmware, see the [Programming Guide](../Programming_Guide.md#troubleshooting).
+
+## 7.1 Connect the Open AIR Mini to your Wi-Fi
+
+1. Take your mobile phone or laptop and connect to the Wi-Fi network **"Open-AIR-Mini Fallback"**.
+   Password: **`ChangeMe@123!`**
+2. A page should open automatically. If it doesn't, open your browser and go to **http://192.168.4.1**
+3. You will see a screen like this:
 <p align="center">
-  <img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Mini/Pictures/13.png"/>
+  <img src="Pictures/13.png"/>
 </p>
 
-Next, select your network and input your credentials. After this step, the device will undergo a reboot process, which may take approximately 4-5 minutes. Once completed, you should be able to see your Home Assistant (HA) environment directly, ensuring a smooth setup process.
+4. Select **your own Wi-Fi network**, fill in your Wi-Fi password and click **Save**.
+5. The Open AIR Mini now restarts and connects to your Wi-Fi. This can take **4–5 minutes**. The "Open-AIR-Mini Fallback" network disappears when it's connected.
 
-Should you encounter any difficulties and the process fails for some reason, you have the option to manually reset the device using the reset button. If the fallback hotspot reappears, this suggests that the Open AIR Mini was unable to establish a connection with your network. In such a case, please attempt the process again.
+Does the "Open-AIR-Mini Fallback" network come back? Then the Open AIR Mini could not connect to your Wi-Fi. Check your Wi-Fi password and try again. You can also restart the Open AIR Mini with the **RESET** button.
 
-It's worth noting that if you're utilizing a hidden SSID you cant use the pre-programmed option!
+## 7.2 Add the Open AIR Mini to Home Assistant
 
-
-Upon successful completion of these steps, your Home Assistant should generate a "New Devices Discovered" notification. To proceed, click on the "Check it Out" option, then select the "Configure" button on the new ESPHome device. A pop-up window should appear next; hit the "Submit" button.
-
-If HA asks for an encryption key use:"YCZELYrS1Di6tDmWNDSFRVaXJEYG9RxAldRHNPXXt3o="
+1. Open Home Assistant. Within a few minutes you should get a **"New devices discovered"** notification.
+2. Click **Check it out**, then click **Configure** on the Open AIR Mini, and click **Submit** in the pop-up.
+   - No notification? Go to **Settings → Devices & services**. The Open AIR Mini is often shown there under **Discovered**. Click **Configure**.
+   - Still not there? Click **+ Add integration**, search for **ESPHome**, and fill in the **IP address of the Open AIR Mini** (you can find it in your router). Leave the port at `6053`.
+3. If Home Assistant asks for an encryption key, use: `YCZELYrS1Di6tDmWNDSFRVaXJEYG9RxAldRHNPXXt3o=`
 
 Congratulations, you're all set! You can now begin creating custom automations for your device. Enjoy exploring the possibilities this brings to your home environment.
 

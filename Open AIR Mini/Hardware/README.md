@@ -3,7 +3,7 @@ Welcome to the Open AIR Mini source files repository! This is where you can find
 
 Each release includes the following files:
 
-**Assy Drawing:** text This file contains essential information about the PCBA layer stack, fabrication details, the size of the PCBA, component designators and their locations, as well as a 3D view of the part.
+**Assy Drawing:** This file contains essential information about the PCBA layer stack, fabrication details, the size of the PCBA, component designators and their locations, as well as a 3D view of the part.
 
 **Schematic Drawing:** This file provides the schematic of the PCBA, giving an overview of the circuit's connections.
 

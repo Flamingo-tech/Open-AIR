@@ -107,6 +107,6 @@ These improvements make the Open AIR Valve more robust, efficient, and easier to
 ---
 
 For full project details, firmware, and hardware documentation, visit the Open AIR repository.
-Here: [Github](https://github.com/Flamingo-tech/Open-AIR)
+Here: [Github](https://github.com/Flamingo-tech/Open_Air)
 
 Products are sold here: [Shop](https://flamingo-shop.nl/collections/open-air)

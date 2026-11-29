@@ -1,10 +1,12 @@
 # ESPHome Open Air Valve
 
-Visit https://esphome.io/ for instructions on how to deploy this firmware.
+The current firmware is **`Open_AIR_Valve_1_DIS_V1.2.1.yaml`**. See the [CHANGELOG](CHANGELOG.md) for what's new, and the [Programming Guide](../../Programming_Guide.md) for step-by-step instructions on how to flash it.
 
-More documentation might come available in future updates. Make sure to copy `example.secrets.yaml` to `secrets.yaml` and fill it with your own wifi credentials.
+Before you begin:
 
-Change the "X" in `open-air-valve.yaml` with a number or a letter. This will help you identify the Open AIR Valves.
+1. Put `Open_AIR_Valve_1_DIS_V1.2.1.yaml`, `disconnected-mode.yaml` and `secrets.yaml` in the same folder.
+2. Fill in `secrets.yaml` with your own Wi-Fi credentials, passwords and API encryption key (see [Fill in your secrets](../../Programming_Guide.md#fill-in-your-secrets)).
+3. Using more than one valve? Change `devicename` and `upper_devicename` at the top of the YAML file (e.g. `open-air-valve-2` / `Open AIR Valve 2`). This will help you identify the Open AIR Valves.
 
 ## Hall Sensor Homing
 
@@ -17,7 +19,7 @@ binary_sensor:
     id: valve_homing_switch
     pin:
       number: GPIO35
-      inverted: true #Change this to "false" if you hava a homing switch from pre V1.4.0 Open AIR Valve.
+      inverted: true #Change this to "false" if you have a homing switch from pre V1.4.0 Open AIR Valve.
     name: "Valve Closed Switch"
 ```
 
@@ -27,15 +29,15 @@ The following sensors are supported right away, either via ESPHome or via a cust
 
 ### New Sensors:
 All Valves are now shipped with these sensors:
-1. [SHT-20](#sensor-support-SHT-20)
-1. [SCD-40](#sensor-support-SCD-4X)
-1. [SGP-41](#sensor-support-SGP-41)
-1. [SCD-40 & SGP-41 Combination Sensor](#SCD-40-&-SGP-41-Combination-Sensor)
+1. [SHT-20](#sensor-support-sht-20)
+1. [SCD-40](#sensor-support-scd-4x)
+1. [SGP-41](#sensor-support-sgp-41)
+1. [SCD-40 & SGP-41 Combination Sensor](#sensor-support-scd-40--sgp-41-combination-sensor)
 
 ### Old Sensors:
 1. [SHT-31](#sensor-support-sht-31)
 1. [Senseair S8](#sensor-support-senseair-s8)
-1. [SHT-31 & Senseair S8 Combination Sensor](#Using-the-Combination-Sensor-with-Senseair-S8-&-SHT-31-on-the-same-board)
+1. [SHT-31 & Senseair S8 Combination Sensor](#using-the-combination-sensor-with-senseair-s8--sht-31-on-the-same-board)
 
 
 ## New:
@@ -219,4 +221,4 @@ sensor:
 
 ## Disconnected Mode
 
-When Home Assistant cannot be reached, either because of a lack of WiFi connection or the Home Assistant server being unavailable, a `disconnected mode` has been added to provide basic functionality to the Open AIR Valve unit. This mode will allow the unit to continue standalone. When losing connection to Home Assistant or to your WI-FI network the valve will open automatically. 
+When Home Assistant cannot be reached, either because of a lack of WiFi connection or the Home Assistant server being unavailable, a `disconnected mode` has been added to provide basic functionality to the Open AIR Valve unit. This mode will allow the unit to continue standalone. When the connection to Home Assistant or to your Wi-Fi network is lost for about 1 minute, the valve opens fully. It is not triggered while the valve is homing. When the connection comes back, the valve returns to the position that was set in Home Assistant. (Available from firmware V1.2.1.)

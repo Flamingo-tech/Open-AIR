@@ -2,7 +2,7 @@
 
  **Special thanks to D.Smith for helping and inspiring me for writing this :)!**
 
- This guide assumes you've chosen the **pre-programmed** option when you've bought the Open AIR Mini. This guide will guide you trough the installation/Home Assistant proces.
+ This guide assumes you've chosen the **pre-programmed** option when you've bought the Open AIR Mini. This guide will guide you through the installation/Home Assistant process.
 
  ## Introduction
 
@@ -20,9 +20,9 @@ Please be aware that this project operates independently and does not have suppo
 
  ## Installation in a Ducobox Silent
 
- The installation proces is done in 7 easy steps!
+ The installation process is done in 7 easy steps!
 
- 1. Locating Your Docubox Silent
+ 1. Locating Your DucoBox Silent
  2. Remove Power
  3. Remove Original Hardware
  4. Insert Open AIR Mini
@@ -30,12 +30,12 @@ Please be aware that this project operates independently and does not have suppo
  6. Powering up Your Open AIR Mini
  7. Adding the Open AIR Mini to Home Assistant
 
-# 1 Locating Your Docubox Silent
+# 1 Locating Your DucoBox Silent
 
 The location of your ventilation box can vary within your home. We encourage you to locate it. As a homeowner, this task should be straightforward and can be quite an enlightening step in familiarizing yourself further with your home's infrastructure. ;)
-Please remove the white cover. You will be greated with:
+Please remove the white cover. You will be greeted with:
 <p align="center">
-  <img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Mini/Pictures/1.jpg"/>
+  <img src="Pictures/1.jpg"/>
 </p>
 
 
@@ -47,26 +47,26 @@ Ensure, then doubly ensure, that you've disconnected the correct plug. It's bett
 
 If you're unsure about any aspect of these steps or find them confusing, don't hesitate to seek help. You might ask someone who's more familiar with the process, or consider hiring a professional. Safety should always be your top priority.
 <p align="center">
-  <img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Mini/Pictures/2.jpg"/>
+  <img src="Pictures/2.jpg"/>
 </p>
 
 
 Proceed to detach the cables from the original Ducobox hardware:
 Press on the orange tabs (highlighted in red in the image provided) and gently pull the wires out from their respective connectors.
 <p align="center">
-  <img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Mini/Pictures/3.jpg"/>
+  <img src="Pictures/3.jpg"/>
 </p>
 
 When done it should look like this:
 <p align="center">
-  <img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Mini/Pictures/4.jpg"/>
+  <img src="Pictures/4.jpg"/>
 </p>
 
 # 3. Remove Original Hardware
 
 Please use a screwdriver to carefully remove the four screws indicated in red in the image provided.
 <p align="center">
-  <img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Mini/Pictures/5.jpg"/>
+  <img src="Pictures/5.jpg"/>
 </p>
 
 
@@ -76,12 +76,12 @@ Be sure to safely store the original circuit board after removal. If you ever de
 
 For the installation of the Open AIR Mini, position it as follows:
 <p align="center">
-  <img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Mini/Pictures/20240302_122919.jpg"/>
+  <img src="Pictures/20240302_122919.jpg"/>
 </p>
 
 Proceed to secure the Open AIR Mini by reinstalling the screws into the locations indicated in red:
 <p align="center">
-  <img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Mini/Pictures/7.jpg"/>
+  <img src="Pictures/7.jpg"/>
 </p>
 
 
@@ -92,7 +92,7 @@ To provide power to your Open Air Mini, you'll need to connect the power cable t
 This process involves pushing the cable in as far as it will go. Once the cable is fully inserted, release the orange tab. Finally, give the cable a gentle pull to confirm it's securely connected. It's essential that the connection is firm to ensure proper operation.
 
 <p align="center">
-  <img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Mini/Pictures/8.jpg"/>
+  <img src="Pictures/8.jpg"/>
 </p>
 
 
@@ -101,7 +101,7 @@ Please pay close attention to the sequence in which the cables need to be connec
 After this connect the motor power:
 
 <p align="center">
-  <img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Mini/Pictures/10.jpg"/>
+  <img src="Pictures/10.jpg"/>
 </p>
 
 
@@ -110,7 +110,7 @@ Please pay close attention to the sequence in which the cables need to be connec
 Now connect the motor data cable:
 
 <p align="center">
-  <img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Mini/Pictures/11.jpg"/>
+  <img src="Pictures/11.jpg"/>
 </p>
 
 
@@ -124,7 +124,7 @@ Reconnect the power plug to your Ducobox. You should now see a multitude of gree
 Ensure that all five LEDs at the top of the circuit board are illuminated. If any of them are not on, please reach out to me at flamingo-tech@protonmail.com for assistance.
 If you have the **pre-programmed option**, the ESPHome LED (marked by the lower green LED) should be blinking.
 <p align="center">
-  <img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Mini/Pictures/12.jpg"/>
+  <img src="Pictures/12.jpg"/>
 </p>
 
 
@@ -132,30 +132,32 @@ Now you can finally close the ventilation box.
 
 # 7. Adding the Open AIR Mini to Home Assistant
 
-Now open your home assistant page.
-If this is the first time using a ESPHOME device:
-Go to settings -> Integrations -> Set up a new integration -> Search for esphome.
-Now click the esphome intergration and fill in the IP adress of the Home Assistant server. 
+Adding the Open AIR Mini to Home Assistant is done in two steps: first you connect the Open AIR Mini to **your Wi-Fi network**, then you add it to **Home Assistant**.
 
-Use your mobile phone and or laptop for this step. Please connect to the following network: "Open-AIR-Mini Fallback"
-Use this password: "ChangeMe@123!"
-Once you've successfully connected to the fallback hotspot using your phone or laptop, opening your browser should direct you to a landing page where you can establish your own network.
-If you don't automatically land on this page, you can manually navigate to it by entering the following URL: http://192.168.4.1 in the browser and navigate to it.
-Upon reaching this page, you should be greeted with a screen that resembles the following:
+> ⚠ The Open AIR Mini only works with **2.4 GHz** Wi-Fi. Using a **hidden** Wi-Fi network (hidden SSID)? Then you can't use the pre-programmed firmware, see the [Programming Guide](../Programming_Guide.md#troubleshooting).
+
+## 7.1 Connect the Open AIR Mini to your Wi-Fi
+
+1. Take your mobile phone or laptop and connect to the Wi-Fi network **"Open-AIR-Mini Fallback"**.
+   Password: **`ChangeMe@123!`**
+2. A page should open automatically. If it doesn't, open your browser and go to **http://192.168.4.1**
+3. You will see a screen like this:
 <p align="center">
-  <img src="https://github.com/Flamingo-tech/Open-AIR/raw/main/Open%20AIR%20Mini/Pictures/13.png"/>
+  <img src="Pictures/13.png"/>
 </p>
 
-Next, select your network and input your credentials. After this step, the device will undergo a reboot process, which may take approximately 4-5 minutes. Once completed, you should be able to see your Home Assistant (HA) environment directly, ensuring a smooth setup process.
+4. Select **your own Wi-Fi network**, fill in your Wi-Fi password and click **Save**.
+5. The Open AIR Mini now restarts and connects to your Wi-Fi. This can take **4–5 minutes**. The "Open-AIR-Mini Fallback" network disappears when it's connected.
 
-Should you encounter any difficulties and the process fails for some reason, you have the option to manually reset the device using the reset button. If the fallback hotspot reappears, this suggests that the Open AIR Mini was unable to establish a connection with your network. In such a case, please attempt the process again.
+Does the "Open-AIR-Mini Fallback" network come back? Then the Open AIR Mini could not connect to your Wi-Fi. Check your Wi-Fi password and try again. You can also restart the Open AIR Mini with the **RESET** button.
 
-It's worth noting that if you're utilizing a hidden SSID you cant use the pre-programmed option!
+## 7.2 Add the Open AIR Mini to Home Assistant
 
-
-Upon successful completion of these steps, your Home Assistant should generate a "New Devices Discovered" notification. To proceed, click on the "Check it Out" option, then select the "Configure" button on the new ESPHome device. A pop-up window should appear next; hit the "Submit" button.
-
-If HA asks for an encryption key use:"YCZELYrS1Di6tDmWNDSFRVaXJEYG9RxAldRHNPXXt3o="
+1. Open Home Assistant. Within a few minutes you should get a **"New devices discovered"** notification.
+2. Click **Check it out**, then click **Configure** on the Open AIR Mini, and click **Submit** in the pop-up.
+   - No notification? Go to **Settings → Devices & services**. The Open AIR Mini is often shown there under **Discovered**. Click **Configure**.
+   - Still not there? Click **+ Add integration**, search for **ESPHome**, and fill in the **IP address of the Open AIR Mini** (you can find it in your router). Leave the port at `6053`.
+3. If Home Assistant asks for an encryption key, use: `YCZELYrS1Di6tDmWNDSFRVaXJEYG9RxAldRHNPXXt3o=`
 
 Congratulations, you're all set! You can now begin creating custom automations for your device. Enjoy exploring the possibilities this brings to your home environment.
 

@@ -5,6 +5,21 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.1]
+
+### Fixed
+
+* Disconnected Mode now actually works. `disconnected-mode.yaml` was not loaded by the main YAML file, so the valve never opened when the connection was lost.
+* Firmware did not compile on ESPHome 2025.x: `VALVE_OPERATION_OPEN` / `VALVE_OPERATION_CLOSED` do not exist. Open and close now report *opening* / *closing* while moving and *idle* when done.
+
+### Changed
+
+* Disconnected Mode starts after Home Assistant has been unreachable for ~1 minute (2 checks, 30 s apart), so short Wi-Fi hiccups don't trigger it.
+* Disconnected Mode is skipped while homing is in progress or when homing has failed.
+* Disconnected Mode no longer overwrites the position set in Home Assistant. When the connection comes back, the valve returns to that position.
+* After a maintenance re-home during Disconnected Mode, the valve opens fully again.
+* Moved `Open_AIR_Valve_1_DIS_V1.2.0.yaml` to the OLD YAML folder.
+
 ## [1.2.0]
 
 ### Changed

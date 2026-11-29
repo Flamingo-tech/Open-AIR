@@ -67,7 +67,7 @@ https://flamingo-shop.nl/products/open-air-valve-3d-printed-parts
 # Step 1 — Insert the Magnet
 
 <p align="center">
-<img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Valve/Hardware/Pictures/Assembly_Guide_Pictures/1000117915.png"/>
+<img src="Pictures/Assembly_Guide_Pictures/1000117915.png"/>
 </p>
 
 1. Place the magnet on a steel surface.  
@@ -81,7 +81,7 @@ https://flamingo-shop.nl/products/open-air-valve-3d-printed-parts
 # Step 2 — Prepare the Valve Body
 
 <p align="center">
-<img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Valve/Hardware/Pictures/Assembly_Guide_Pictures/1000117895.png"/>
+<img src="Pictures/Assembly_Guide_Pictures/1000117895.png"/>
 </p>
 
 Place the main valve body flat on your desk with the open side facing up.
@@ -91,7 +91,7 @@ Place the main valve body flat on your desk with the open side facing up.
 # Step 3 — Install the Bearing into the Valve Disk
 
 <p align="center">
-<img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Valve/Hardware/Pictures/Assembly_Guide_Pictures/1000117894.png"/>
+<img src="Pictures/Assembly_Guide_Pictures/1000117894.png"/>
 </p>
 
 Press the 606Z bearing onto the plastic shaft of the valve disk.
@@ -103,7 +103,7 @@ The bearing should fit snugly and sit fully in place.
 # Step 4 — Install Valve Disk into Valve Body
 
 <p align="center">
-<img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Valve/Hardware/Pictures/Assembly_Guide_Pictures/1000117892.png"/>
+<img src="Pictures/Assembly_Guide_Pictures/1000117892.png"/>
 </p>
 
 Place the assembled valve disk into the valve body.
@@ -115,7 +115,7 @@ Ensure it rotates freely.
 # Step 5 — Close the Valve Body
 
 <p align="center">
-<img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Valve/Hardware/Pictures/Assembly_Guide_Pictures/1000117891.png"/>
+<img src="Pictures/Assembly_Guide_Pictures/1000117891.png"/>
 </p>
 
 Place the top valve body half onto the assembly.
@@ -125,7 +125,7 @@ Ensure:
 - Both halves sit evenly  
 
 <p align="center">
-<img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Valve/Hardware/Pictures/Assembly_Guide_Pictures/1000117888.png"/>
+<img src="Pictures/Assembly_Guide_Pictures/1000117888.png"/>
 </p>
 
 Press the halves together firmly using both hands.
@@ -135,7 +135,7 @@ Press the halves together firmly using both hands.
 The assembled body should look like this:
 
 <p align="center">
-<img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Valve/Hardware/Pictures/Assembly_Guide_Pictures/1000117887.png"/>
+<img src="Pictures/Assembly_Guide_Pictures/1000117887.png"/>
 </p>
 
 Secure the two halves with four M3x6 Bolts!
@@ -145,13 +145,13 @@ Secure the two halves with four M3x6 Bolts!
 # Step 6 — Install the Hall Sensor PCBA
 
 <p align="center">
-<img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Valve/Hardware/Pictures/Assembly_Guide_Pictures/1000117893.png"/>
+<img src="Pictures/Assembly_Guide_Pictures/1000117893.png"/>
 </p>
 
 Route the Hall sensor cable through the cable hole:
 
 <p align="center">
-<img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Valve/Hardware/Pictures/Assembly_Guide_Pictures/1000117896.png"/>
+<img src="Pictures/Assembly_Guide_Pictures/1000117896.png"/>
 </p>
 
 Secure the Hall sensor using the M2×6 bolts:
@@ -160,11 +160,11 @@ Secure the Hall sensor using the M2×6 bolts:
 2. Install the left bolt second  
 
 <p align="center">
-<img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Valve/Hardware/Pictures/Assembly_Guide_Pictures/1000117897.png"/>
+<img src="Pictures/Assembly_Guide_Pictures/1000117897.png"/>
 </p>
 
 <p align="center">
-<img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Valve/Hardware/Pictures/Assembly_Guide_Pictures/1000117898.png"/>
+<img src="Pictures/Assembly_Guide_Pictures/1000117898.png"/>
 </p>
 
 ---
@@ -172,7 +172,7 @@ Secure the Hall sensor using the M2×6 bolts:
 # Step 7 — Install the Main PCBA
 
 <p align="center">
-<img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Valve/Hardware/Pictures/Assembly_Guide_Pictures/1000117900.png"/>
+<img src="Pictures/Assembly_Guide_Pictures/1000117900.png"/>
 </p>
 
 Place the main PCBA into the valve body.
@@ -190,7 +190,7 @@ Hand-tighten only.
 # Step 8 — Install the Motor
 
 <p align="center">
-<img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Valve/Hardware/Pictures/Assembly_Guide_Pictures/1000117902.png"/>
+<img src="Pictures/Assembly_Guide_Pictures/1000117902.png"/>
 </p>
 
 Align the flat sides of:
@@ -209,7 +209,7 @@ Secure the motor using 2 × M3×6 bolts.
 # Step 9 — Connect and Route Cables
 
 <p align="center">
-<img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Valve/Hardware/Pictures/Assembly_Guide_Pictures/1000117905.png"/>
+<img src="Pictures/Assembly_Guide_Pictures/1000117905.png"/>
 </p>
 
 Connect:
@@ -224,7 +224,7 @@ Secure cables neatly using a zip tie.
 # Step 10 — Apply the Label
 
 <p align="center">
-<img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Valve/Hardware/Pictures/Assembly_Guide_Pictures/1000117914.png"/>
+<img src="Pictures/Assembly_Guide_Pictures/1000117914.png"/>
 </p>
 
 Place the sticker on top of the motor.
@@ -236,7 +236,7 @@ Mark valve configuration using a permanent marker if needed.
 # Step 11 — Install Optional Sensor Module
 
 <p align="center">
-<img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Valve/Hardware/Pictures/Assembly_Guide_Pictures/1000117912.png"/>
+<img src="Pictures/Assembly_Guide_Pictures/1000117912.png"/>
 </p>
 
 Route the sensor cable through the housing.
