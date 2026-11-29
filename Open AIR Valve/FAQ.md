@@ -21,7 +21,7 @@ Want to install a valve **in an air duct** instead? Then you need the [External 
 ### Can I use it together with my original Duco valves or Duco board?
 **Original Duco valves are not supported.** The Open AIR Valves are controlled from Home Assistant.
 
-> **TODO (Flamingo):** Do the valves need an Open AIR Mini in the box, or do they also work with the original Duco board?
+The valves **also work with the original Duco board**: they are controlled separately from Home Assistant. But we **don't recommend this setup**. The original board doesn't know what the valves are doing, so matching the airflow to the valve positions is very difficult. With an [Open AIR Mini](../Open%20AIR%20Mini) both are controlled from Home Assistant and work together.
 
 ### How many valves can I use, and which power supply do I need?
 You need **one** [Open AIR Valve Power Supply](https://flamingo-shop.nl/products/open-air-valve-power-supply) per system:
@@ -98,3 +98,6 @@ See [What's new in V3.1](Hardware/Open%20AIR%20Valve%203D%20prints/README.md).
 The parts are designed for **5 % infill**. The official parts are printed in **recycled PETG**.
 
 > **TODO (Flamingo):** Layer height, number of walls, supports, nozzle size, and can PLA be used?
+
+### What warranty do I get?
+**3 years** on all Open AIR products, except sensors. The warranty on a sensor module depends on where it is used: using it in a **smoking environment voids the warranty**, because smoke breaks the sensors. See the [Sensors FAQ](../Open%20AIR%20Sensors/FAQ.md#what-warranty-do-i-get-on-the-sensors).

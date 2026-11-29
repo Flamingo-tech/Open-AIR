@@ -36,7 +36,7 @@ Your motor needs these connections (most EBM-Papst motors have them):
 
 See the [Open AIR Mini README](README.md#supported-ventilation-boxes) for the wiring diagram.
 
-> **TODO (Flamingo):** Add a list of other boxes that users have confirmed to work.
+Got the Open AIR Mini working in another ventilation box? Let us know by opening an [issue on GitHub](https://github.com/Flamingo-tech/Open_Air/issues), so we can add it to the list!
 
 ### Which version do I need: Silent, Reno or Orcon?
 | Your ventilation box | Version |
@@ -56,12 +56,11 @@ Only the **Reno version** has wired Ethernet (next to Wi-Fi). The Silent and Orc
 - **RF (wireless) devices are not supported**, neither from Duco nor from Orcon.
 - **Original Duco valves are not supported.** Use the [Open AIR Valve](../Open%20AIR%20Valve) instead.
 - **Original Orcon sensors are not supported.**
-- Some **older Duco sensors** can be used with the right firmware configuration: the Senseair S8 CO2 sensor (original Duco CO2 sensor) and the SHT-31 / SHT-20 humidity sensors. See [sensor support](Software/README.md#sensors).
-
-> **TODO (Flamingo):** Do wired Duco/Perilex switches still work? Which original Duco sensors exactly (part numbers)?
+- **Wired sensors work**, with the right firmware configuration: for example the Senseair S8 CO2 sensor (original Duco CO2 sensor) and the SHT-31 / SHT-20 humidity sensors. See [sensor support](Software/README.md#sensors).
+- **Perilex switches** work with the Open AIR Mini for the **DucoBox 2.0**.
 
 ### Can I go back to the original board?
-> **TODO (Flamingo):** Can users simply reinstall the original board? Should they keep it?
+Yes. Put the original board back and your ventilation box is completely restored to its original state. So **keep your original board** in a safe place.
 
 ---
 
@@ -76,7 +75,8 @@ Which sensors are supported, and how to configure them: [sensor support](Softwar
 ### How do I change the fan speed?
 Add the Open AIR Mini to a Home Assistant dashboard, **long-press the fan icon** and set the speed. You can also use the fan in Home Assistant automations, for example to ventilate harder when the humidity rises.
 
-> **TODO (Flamingo):** Is there a minimum speed below which the motor stops? Can users set one?
+### Why does the motor stop at a low speed?
+Below about **15 %** the motor might turn off. The exact point depends on the type of motor in your ventilation box. To find the cut-off point of your motor: lower the speed step by step and watch the **RPM** of the motor in Home Assistant. When the RPM drops to 0, you've found it. Then don't set the speed below that point in your automations.
 
 ### What happens when my Wi-Fi or Home Assistant goes down?
 The Open AIR Mini switches to **Disconnected Mode** and keeps ventilating on its own:
@@ -107,6 +107,7 @@ All five power LEDs (AC/DC, SENSE, SENSE 2, ESP32, MOTOR) must be on. See [Troub
 The Open AIR Mini is connected to **230 V**. **Always remove the power plug** of your ventilation box before you open it, and check this twice. Not sure? Ask someone with experience or hire a professional. Follow the [installation manual](Installation%20Manual_DucoBox_Silent_Focus_Connect.md) step by step.
 
 ### What about the warranty of my ventilation box?
-This project is not supported by or affiliated with Duco or Orcon. Modifying your ventilation box is at your own risk.
+This project is not supported by or affiliated with Duco or Orcon. Modifying your ventilation box is at your own risk. Because you can always put the original board back, the modification is fully reversible.
 
-> **TODO (Flamingo):** Add info on the warranty of the Open AIR Mini itself.
+### What warranty do I get on the Open AIR Mini?
+**3 years** on all Open AIR products, except sensors. The warranty on sensors depends on where they are used: using a sensor in a **smoking environment voids the warranty**, because smoke breaks the sensors. See the [Sensors FAQ](../Open%20AIR%20Sensors/FAQ.md#what-warranty-do-i-get-on-the-sensors).

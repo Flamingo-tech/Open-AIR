@@ -12,7 +12,12 @@ Depending on the version you choose:
 ### Do I need the SPS30 particle sensor?
 The SPS30 measures **fine dust** (particulate matter), for example from cooking, candles, a wood stove or outdoor air pollution. Without the SPS30 you still get humidity, temperature, CO2, VOC and NOx.
 
-> **TODO (Flamingo):** Your advice: when is the SPS30 worth it?
+The SPS30 is worth it when:
+- you or someone in your home has **allergies or asthma**
+- you have a **gas or wood stove**, or often burn **candles**
+- you want to monitor your **kitchen**: cooking releases a lot of fine dust
+- you live **near a busy road** and want to know how that affects the air inside
+- you use a **3D printer**, which releases fine particles into the air
 
 ### What do the CO2, VOC and NOx values mean?
 **CO2** (in ppm) shows how well a room is ventilated. Outdoor air is about 420 ppm.
@@ -49,27 +54,23 @@ Because the VOC and NOx index learn from the last 24 hours, the values are most 
 Sources: Sensirion, [What is Sensirion's VOC Index?](https://www.sudo.is/docs/esphome/components/sgp4x/Info_Note_VOC_Index.pdf), [What is Sensirion's NOx Index?](https://www.sudo.is/docs/esphome/components/sgp4x/Info_Note_NOx_Index.pdf), [SCD4x CO2 Gadget User Guide](https://sensirion.com/media/documents/033FD1CE/617BD95D/Sensirion_CO2_Sensors_SCD4x_CO2_Gadget_User_Guide_1.pdf) and [Improving Indoor Air Quality](https://sensirion.com/media/media/file/20966D8A/691DC17F/IAQ_Brochure.pdf).
 
 ### Where should I place it?
-> **TODO (Flamingo):** Your advice on placement (height, away from windows / kitchen / direct sunlight, distance from people).
+- **Away from windows and doors**: fresh air coming in gives values that don't represent the room.
+- **Out of direct sunlight and away from heat sources** such as radiators: heat makes the temperature and humidity readings wrong.
+- **Not right next to people**: your breath raises the CO2 value close to the sensor.
 
 ### Wi-Fi or Ethernet?
 The Sense Pro has both **Wi-Fi** and **wired Ethernet**. Ethernet gives the most stable connection. When ordering a pre-programmed Sense Pro you choose Wi-Fi or Ethernet.
 
-> **TODO (Flamingo):** Can users switch between Wi-Fi and Ethernet later? (By flashing the other firmware?)
+Yes, you can switch later: flash the other firmware (Wi-Fi or Ethernet). See the [Programming Guide](../Programming_Guide.md).
 
 ### How is it powered?
-Via **USB-C** (5 V).
-
-> **TODO (Flamingo):** Which power supply / how much current is needed (with SPS30)?
+Via **USB-C** (5 V). A standard USB-C charger of **5 V / 1 A** is enough, also with the SPS30.
 
 ### Which display can I connect?
-The Sense Pro has a 16-pin FFC display connector.
-
-> **TODO (Flamingo):** Which display(s) are supported?
+The Sense Pro has a 16-pin FFC display connector, but **no display is officially supported yet**.
 
 ### What can I connect to the Qwiic port?
 Any **Qwiic / STEMMA QT** (I2C, 3.3 V) sensor or module that ESPHome supports, for example an extra temperature or light sensor.
-
-> **TODO (Flamingo):** Confirm, and add examples that you have tested.
 
 ### Where can I find the firmware?
 The ESPHome configuration will be published in the [Software](Software) folder. A pre-programmed Sense Pro works out of the box: add it to Home Assistant via the ESPHome integration.
