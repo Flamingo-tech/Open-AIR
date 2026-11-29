@@ -53,16 +53,16 @@ The following sensors are supported right away, either via ESPHome or via a cust
 
 ### New Sensors:
 All Open AIR Minis are now shipped with these sensors:
-1. [SHT-4x](#sensor-support-SHT-4x)
-1. [SCD-40](#sensor-support-SCD-4X)
-1. [SGP-41](#sensor-support-SGP-41)
-1. [SCD-40 & SGP-41 Combination Sensor](#SCD-40-&-SGP-41-Combination-Sensor)
+1. [SHT-4x](#sensor-support-sht-4x)
+1. [SCD-40](#sensor-support-scd-4x)
+1. [SGP-41](#sensor-support-sgp-41)
+1. [SCD-40 & SGP-41 Combination Sensor](#sensor-support-scd-40--sgp-41-combination-sensor)
 
 ### Old Sensors:
 1. [SHT-31](#sensor-support-sht-31)
 1. [Senseair S8](#sensor-support-senseair-s8)
-1. [SHT-31 & Senseair S8 Combination Sensor](#Using-the-Combination-Sensor-with-Senseair-S8-&-SHT-31-on-the-same-board)
-1. [SHT-20](#sensor-support-SHT-20)
+1. [SHT-31 & Senseair S8 Combination Sensor](#using-the-combination-sensor-with-senseair-s8--sht-31-on-the-same-board)
+1. [SHT-20](#sensor-support-sht-20)
 
 
 ## New:
@@ -263,7 +263,7 @@ sensor:
 
 ###  Notes on using multiple sensors
 
-Change all the 'x' in the document to a number or a letter if you are using multiple sensors and want to be able to clearly identify which is which, and also to prevent conflicts in id namings. If sensors have identical names they wont show up in HA.
+Change all the 'x' in the document to a number or a letter if you are using multiple sensors and want to be able to clearly identify which is which, and also to prevent conflicts in id names. If sensors have identical names they wont show up in HA.
 
 ## Disconnected Mode
 

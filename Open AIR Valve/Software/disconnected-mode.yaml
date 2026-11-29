@@ -1,12 +1,32 @@
+# Disconnected Mode for the Open AIR Valve
+#
+# Executed by the "Disconnected Mode check" interval in the main YAML file when
+# Home Assistant has been unreachable for about a minute.
+#
+# - Opens the valve fully (100 %), so your ventilation keeps working.
+# - Does NOT change the position you set in Home Assistant (last_cmd_pos):
+#   when the connection comes back, the valve returns to that position.
 - id: disconnected_mode
   mode: single
   then:
-    - logger.log:
-        format: "Disconnected Mode Triggered"
     - lambda: |-
-        // Move to 100% and publish optimistic state
-        id(my_stepper).set_target(525);
-        id(last_cmd_pos) = 1.0f;
+        if (!id(disconnected_mode_active)) {
+          ESP_LOGW("disconnected", "Home Assistant unreachable: Disconnected Mode active, opening valve fully");
+          id(disconnected_mode_active) = true;
+        }
+
+        // Fully open = last entry of the lookup table (100 %)
+        const int steps = id(valve_capacity_lookup_table)[100];
+        if (id(my_stepper).target_position == steps) return;  // already (moving to) fully open
+
+        id(my_stepper).set_target(steps);
         id(air_valve).position = 1.0f;
+        id(air_valve).current_operation = VALVE_OPERATION_OPENING;
+        id(air_valve).publish_state();
+    - wait_until:
+        condition:
+          lambda: 'return abs(id(my_stepper).current_position - id(my_stepper).target_position) <= 1;'
+        timeout: 30s
+    - lambda: |-
         id(air_valve).current_operation = VALVE_OPERATION_IDLE;
         id(air_valve).publish_state();

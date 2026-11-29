@@ -9,11 +9,11 @@
  
  This is at maximum speed (before foam):
  <p align="center">
-  <img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Foam/test%20WITHOUT%20Foam.jpg"/>
+  <img src="test%20WITHOUT%20Foam.jpg"/>
 </p>
  And then with foam installed:
  <p align="center">
-  <img src="https://github.com/Flamingo-tech/Open-AIR/blob/main/Open%20AIR%20Foam/Test%20WITH%20Foam.jpg"/>
+  <img src="Test%20WITH%20Foam.jpg"/>
 </p>
 
  This foam has the following dimensions:
